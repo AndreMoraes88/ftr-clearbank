@@ -1,0 +1,7 @@
+# Dependências Opcionais
+
+# Para usar analise_pandas.py (Análise com pandas)
+pandas>=1.5.0
+
+# Para usar grafico_mensal.py (Visualização com matplotlib)
+matplotlib>=3.5.0

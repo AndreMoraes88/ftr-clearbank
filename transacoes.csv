@@ -1,0 +1,16 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI001,credito,3500.00,Salário janeiro,salario
+2,2026-01-12,CLI002,debito,180.50,Supermercado,compra
+3,2026-01-20,CLI001,debito,abc,Erro de sistema,compra
+4,2026-02-03,,debito,200.00,Sem cliente,transferencia
+5,2026-02-14,CLI003,credito,15000.00,Transferência suspeita,transferencia
+6,2026-02-18,CLI002,debito,320.00,Conta de luz,conta
+7,2026-03-01,CLI001,credito,3500.00,Salário março,salario
+8,2026-03-10,CLI003,debito,99.90,Streaming,assinatura
+9,2026-03-10,CLI003,debito,99.90,Streaming,assinatura
+10,2026-04-15,CLI004,credito,500.00,Depósito,deposito
+11,04-15-2026,CLI005,credito,250.00,Depósito alternativo,deposito
+12,2026-02-30,CLI006,debito,75.00,Data inválida,data
+13,2026-05-05,CLI007,debito,-50.00,Estorno negativo,ajuste
+14,2026-05-20,CLI008,credito,100000.00,Investimento externo,transferencia
+15,2026-06-01,CLI009,debito,45.00,Cafeteria,compra

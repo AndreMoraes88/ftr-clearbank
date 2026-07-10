@@ -1,0 +1,128 @@
+{
+  "gerado_em": "2026-07-09",
+  "total_transacoes_validas": 10,
+  "total_transacoes_invalidas": 5,
+  "resumo_mensal": {
+    "2026-01": {
+      "quantidade": 2,
+      "total_credito": 3500.0,
+      "total_debito": 180.5,
+      "saldo": 3319.5,
+      "media": 1840.25,
+      "maior_valor": 3500.0,
+      "menor_valor": 180.5,
+      "top_categorias": [
+        [
+          "salario",
+          1
+        ],
+        [
+          "compra",
+          1
+        ]
+      ]
+    },
+    "2026-02": {
+      "quantidade": 2,
+      "total_credito": 15000.0,
+      "total_debito": 320.0,
+      "saldo": 14680.0,
+      "media": 7660.0,
+      "maior_valor": 15000.0,
+      "menor_valor": 320.0,
+      "top_categorias": [
+        [
+          "transferencia",
+          1
+        ],
+        [
+          "conta",
+          1
+        ]
+      ]
+    },
+    "2026-03": {
+      "quantidade": 3,
+      "total_credito": 3500.0,
+      "total_debito": 199.8,
+      "saldo": 3300.2,
+      "media": 1233.2666666666667,
+      "maior_valor": 3500.0,
+      "menor_valor": 99.9,
+      "top_categorias": [
+        [
+          "assinatura",
+          2
+        ],
+        [
+          "salario",
+          1
+        ]
+      ]
+    },
+    "2026-04": {
+      "quantidade": 1,
+      "total_credito": 500.0,
+      "total_debito": 0.0,
+      "saldo": 500.0,
+      "media": 500.0,
+      "maior_valor": 500.0,
+      "menor_valor": 500.0,
+      "top_categorias": [
+        [
+          "deposito",
+          1
+        ]
+      ]
+    },
+    "2026-05": {
+      "quantidade": 1,
+      "total_credito": 100000.0,
+      "total_debito": 0.0,
+      "saldo": 100000.0,
+      "media": 100000.0,
+      "maior_valor": 100000.0,
+      "menor_valor": 100000.0,
+      "top_categorias": [
+        [
+          "transferencia",
+          1
+        ]
+      ]
+    },
+    "2026-06": {
+      "quantidade": 1,
+      "total_credito": 0.0,
+      "total_debito": 45.0,
+      "saldo": -45.0,
+      "media": 45.0,
+      "maior_valor": 45.0,
+      "menor_valor": 45.0,
+      "top_categorias": [
+        [
+          "compra",
+          1
+        ]
+      ]
+    }
+  },
+  "periodo_analisado": {
+    "inicio": "2026-01-05",
+    "fim": "2026-06-01"
+  },
+  "transacoes_suspeitas": [
+    {
+      "id": "5",
+      "cliente_id": "CLI003",
+      "data": "2026-02-14",
+      "valor": 15000.0
+    },
+    {
+      "id": "14",
+      "cliente_id": "CLI008",
+      "data": "2026-05-20",
+      "valor": 100000.0
+    }
+  ],
+  "dias_intervalo": 147
+}
